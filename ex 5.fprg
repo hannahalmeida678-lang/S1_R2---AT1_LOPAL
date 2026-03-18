@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ex 5"/>
+        <attribute name="authors" value="I1D46B"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-18 02:37:34 "/>
+        <attribute name="created" value="STFENDZCO0VDRlA1MDdEMTI2MzU5MTsyMDI2LTAzLTE4OyIwMjozNDoyMyAiOzI0MjY="/>
+        <attribute name="edited" value="STFENDZCO0VDRlA1MDdEMTI2MzU5MTsyMDI2LTAzLTE4OyIwMjozNzozNCAiOzE7MjUzOQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n1" type="Integer" array="False" size=""/>
+            <declare name="n2" type="Integer" array="False" size=""/>
+            <output expression="&quot;insira a primeira nota&quot;" newline="True"/>
+            <input variable="n1"/>
+            <output expression="&quot;insira a segunda nota&quot;" newline="True"/>
+            <input variable="n2"/>
+            <output expression="&quot;a media &#233; &quot; &amp;  n1+n2/2" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
